@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ملف السيرة النبوية الكاملة - الشيخ علاء حامد</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --beige-50: #FAF6EE;
+    --beige-100: #F3EAD3;
+    --beige-200: #E8D5B0;
+    --beige-300: #D4B483;
+    --gold-400: #B8860B;
+    --gold-500: #9A6E00;
+    --gold-600: #7D5500;
+    --brown-700: #5C3D1E;
+    --brown-800: #3E2208;
+    --brown-900: #2A1500;
+    --text-dark: #2A1500;
+    --text-mid: #5C3D1E;
+    --text-light: #8B6845;
+  }
+
+  body {
+    font-family: 'Noto Naskh Arabic', 'Amiri', Georgia, serif;
+    background: var(--beige-50);
+    color: var(--text-dark);
+    min-height: 100vh;
+    direction: rtl;
+  }
+
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 16px 48px;
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    background: var(--beige-100);
+    border-bottom: 2px solid var(--beige-200);
+    padding: 36px 24px 28px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header::before, .header::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-400), transparent);
+  }
+  .header::before { top: 12px; }
+  .header::after { bottom: 12px; }
+
+  .header-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    background: var(--beige-200);
+    border-radius: 50%;
+    border: 2px solid var(--gold-400);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .header-icon svg {
+    width: 34px;
+    height: 34px;
+    fill: var(--gold-500);
+  }
+
+  .header h1 {
+    font-family: 'Amiri', serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--brown-800);
+    line-height: 1.5;
+    margin-bottom: 6px;
+  }
+
+  .header .author {
+    font-size: 1rem;
+    color: var(--text-mid);
+    font-weight: 400;
+  }
+
+  /* ===== BISMILLAH ===== */
+  .bismillah {
+    text-align: center;
+    padding: 20px 24px 8px;
+    font-family: 'Amiri', serif;
+    font-size: 1.1rem;
+    color: var(--text-mid);
+    font-style: italic;
+  }
+
+  /* ===== INTRO CARD ===== */
+  .intro-card {
+    background: var(--beige-100);
+    border: 1px solid var(--beige-200);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 16px 0;
+    font-size: 0.9rem;
+    line-height: 2;
+    color: var(--text-mid);
+    text-align: center;
+  }
+
+  /* ===== NOTICE BOX ===== */
+  .notice-box {
+    background: #FFF8EE;
+    border: 1px solid var(--beige-300);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 16px 0;
+    position: relative;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .notice-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--beige-200);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .notice-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--gold-500);
+  }
+
+  .notice-box h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--brown-800);
+    margin-bottom: 6px;
+  }
+
+  .notice-box p {
+    font-size: 0.88rem;
+    line-height: 1.9;
+    color: var(--text-mid);
+  }
+
+  /* ===== SECTION TITLE ===== */
+  .section-title {
+    text-align: center;
+    font-family: 'Amiri', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--brown-800);
+    padding: 24px 0 12px;
+    position: relative;
+  }
+
+  .section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: var(--gold-400);
+    margin: 8px auto 0;
+    border-radius: 2px;
+  }
+
+  /* ===== DOWNLOAD LINKS ===== */
+  .download-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 4px 0;
+  }
+
+  .download-card {
+    background: var(--beige-100);
+    border: 1px solid var(--beige-200);
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.2s, border-color 0.2s;
+  }
+
+  .download-card:hover {
+    background: var(--beige-200);
+    border-color: var(--gold-400);
+  }
+
+  .download-card-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background: var(--beige-200);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--beige-300);
+  }
+
+  .download-card-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: var(--gold-500);
+  }
+
+  .download-card-info {
+    flex: 1;
+  }
+
+  .download-card-info .name {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--brown-800);
+    margin-bottom: 3px;
+  }
+
+  .download-card-info .desc {
+    font-size: 0.8rem;
+    color: var(--text-light);
+    direction: ltr;
+    text-align: right;
+  }
+
+  .btn-download {
+    background: var(--gold-500);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s;
+    display: inline-block;
+  }
+
+  .btn-download:hover {
+    background: var(--gold-600);
+  }
+
+  .btn-visit {
+    background: transparent;
+    color: var(--gold-500);
+    border: 1.5px solid var(--gold-400);
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s;
+    display: inline-block;
+  }
+
+  .btn-visit:hover {
+    background: var(--beige-200);
+  }
+
+  /* ===== DUA BOX ===== */
+  .dua-box {
+    background: var(--beige-200);
+    border: 1px solid var(--beige-300);
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+    margin: 24px 0 0;
+  }
+
+  .dua-box .folder-icon {
+    width: 56px;
+    height: 56px;
+    background: var(--beige-50);
+    border-radius: 50%;
+    border: 2px solid var(--beige-300);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+  }
+
+  .dua-box .folder-icon svg {
+    width: 28px;
+    height: 28px;
+    fill: var(--gold-400);
+  }
+
+  .dua-box h3 {
+    font-family: 'Amiri', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--brown-800);
+    margin-bottom: 10px;
+  }
+
+  .dua-box p {
+    font-size: 0.9rem;
+    line-height: 1.95;
+    color: var(--text-mid);
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    text-align: center;
+    padding: 20px 0 8px;
+    font-size: 0.78rem;
+    color: var(--text-light);
+    border-top: 1px solid var(--beige-200);
+    margin-top: 28px;
+    line-height: 2;
+  }
+
+  /* ===== ORNAMENT ===== */
+  .ornament {
+    text-align: center;
+    color: var(--gold-400);
+    font-size: 1.3rem;
+    padding: 6px 0;
+    letter-spacing: 6px;
+  }
+
+  /* Decorative divider */
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0 4px;
+  }
+  .divider-line {
+    flex: 1;
+    height: 1px;
+    background: var(--beige-200);
+  }
+  .divider-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--gold-400);
+  }
+</style>
+</head>
+<body>
+
+<!-- ======= HEADER ======= -->
+<div class="header">
+  <div class="header-icon">
+    <!-- Book icon -->
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M21 4H7C5.34 4 4 5.34 4 7v14c0 .55.45 1 1 1h14c.55 0 1-.45 1-1V5c0-.55-.45-1-1-1zm-1 14H7c-.55 0-1-.45-1-1V7c0-.55.45-1 1-1h13v12zM3 6h1v13H3zM8 8h8v1H8zm0 3h8v1H8zm0 3h6v1H8z"/>
+    </svg>
+  </div>
+  <h1>ملف السيرة النبوية الكاملة<br>للشيخ علاء حامد</h1>
+</div>
+
+<div class="container">
+
+  <!-- Bismillah -->
+  <div class="bismillah">
+    الحمد لله والصلاة والسلام على رسول الله ﷺ وعلى آله وصحبه ومن والاه
+  </div>
+
+  <!-- Ornament -->
+  <div class="ornament">❧ ✦ ❧</div>
+
+  <!-- Intro -->
+  <div class="intro-card">
+    أما بعد: فهذا ملف السيرة النبوية الذي يُربي على الإيمان الصافي المتصل بالله.
+    ونظراً لكثرة طلب الإخوة والأخوات عن هذا الملف، قمنا: تيسيراً لكم بجمعه وتوفيره
+    لكم كاملاً. تيسّر الله عليكم دراسته ونشره.
+  </div>
+
+  <!-- Notice -->
+  <div class="notice-box">
+    <div class="notice-icon">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15c-.55 0-1-.45-1-1v-4c0-.55.45-1 1-1s1 .45 1 1v4c0 .55-.45 1-1 1zm1-8h-2V7h2v2z"/></svg>
+    </div>
+    <div>
+      <h3>تنويه هام</h3>
+      <p>هذا الملف ليس من جهدي أو تدويني، وإنما قمت بجمعه وتوفيره لكم رغبةً في نشر العلم النافع والدلالة على الخير.</p>
+    </div>
+  </div>
+
+  <!-- Divider -->
+  <div class="divider"><div class="divider-line"></div><div class="divider-dot"></div><div class="divider-line"></div></div>
+
+  <!-- Download Section -->
+  <div class="section-title">روابط التحميل المباشرة</div>
+
+  <div class="download-links">
+
+    <!-- Archive.org -->
+    <div class="download-card">
+      <div class="download-card-icon">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4v2h16V4zm0 4H4l-2 12h20L20 8zm-8 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
+      </div>
+      <div class="download-card-info">
+        <div class="name">موقع الأرشيفـ</div>
+        <div class="desc">تحميل مباشر وسريع من Archive.org</div>
+      </div>
+      <a class="btn-download" href="https://archive.org/details/20260612_20260612_0724" target="_blank" rel="noopener">تحميل الملف</a>
+    </div>
+
+    <!-- Telegram -->
+    <div class="download-card">
+      <div class="download-card-icon">
+        <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+      </div>
+      <div class="download-card-info">
+        <div class="name">قناة التليجرام</div>
+        <div class="desc">تابع القناة للمزيد من المحتوى النافع والتحديثات</div>
+      </div>
+      <a class="btn-visit" href="https://t.me/AalaaHamed" target="_blank" rel="noopener">زيارة القناة</a>
+    </div>
+
+    <!-- Google Drive -->
+    <div class="download-card">
+      <div class="download-card-icon">
+        <svg viewBox="0 0 24 24"><path d="M6.6 15L4 19.5h16L17.4 15H6.6zM8.4 5L4 12.5h4.8l4.4-7.5H8.4zm7.2 0h-4.4l4.4 7.5H20L15.6 5z"/></svg>
+      </div>
+      <div class="download-card-info">
+        <div class="name">جوجل درايف</div>
+        <div class="desc">رابط تحميل بديل وسريع ومباشر</div>
+      </div>
+      <a class="btn-download" href="https://drive.google.com/file/d/1ZBZACUVIWaaczG-TsDX-gD4ySHi3LJfZ/view?usp=drivesdk" target="_blank" rel="noopener">تحميل من جوجل درايف</a>
+    </div>
+
+  </div>
+
+  <!-- Divider -->
+  <div class="divider" style="margin-top:28px"><div class="divider-line"></div><div class="divider-dot"></div><div class="divider-line"></div></div>
+
+  <!-- Dua Box -->
+  <div class="dua-box">
+    <div class="folder-icon">
+      <svg viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z"/></svg>
+    </div>
+    <h3>ادعوا لنا</h3>
+    <p>
+      نرجو منكم أن تدعوا لنا بالخير والتوفيق في نشر العلم النافع،
+      وأن يتقبل الله منا ومنكم صالح الأعمال.
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    الدال على الخير كفاعله · ساهموا معنا في نشر هذا الملف في المجموعات والصفحات لتعم الفائدة
+    <br>
+    © 2026 · جميع الحقوق محفوظة
+  </div>
+
+</div><!-- /container -->
+
+</body>
+</html>
